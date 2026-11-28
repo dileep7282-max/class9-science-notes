@@ -34,11 +34,68 @@ main{padding:25px 0 48px}
 .note{margin-top:18px;padding:14px 16px;background:#fff8df;border:1px solid #f0dfaa;border-radius:13px;color:#69531b;font-size:14px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:22px}
 @media(max-width:620px){.chapters{grid-template-columns:1fr}.hero{padding-top:32px}.chapter{min-height:98px}.name{font-size:16px}}
+ 
+.teacher-profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.teacher-photo {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+.teacher-details h2 {
+  color: white;
+  font-size: 21px;
+  margin: 0 0 5px;
+}
+
+.teacher-details p {
+  color: white;
+  margin: 4px 0;
+  font-weight: 600;
+}
+
+.teacher-details span {
+  color: #e3efff;
+  font-size: 13px;
+}
+
+@media(max-width:620px) {
+  .teacher-photo {
+    width: 78px;
+    height: 78px;
+  }
+  .teacher-details h2 {
+    font-size: 17px;
+  }
+}
+
 </style>
 </head>
 <body>
 <header class="hero">
  <div class="wrap">
+  
+<div class="teacher-profile">
+  <img src="dileep_kumar_profile.jpg"
+       alt="Dileep Kumar"
+       class="teacher-photo">
+
+  <div class="teacher-details">
+    <h2>Dileep Kumar (TGT N.Sc)</h2>
+    <p>शिक्षक एवं कंटेंट निर्माता</p>
+    <span>हिंदी माध्यम • विज्ञान शिक्षा</span>
+  </div>
+</div>
+
   <span class="tag">नई NCERT • हिंदी माध्यम</span>
   <h1>कक्षा 9 – विज्ञान</h1>
   <p>अध्यायवार अध्ययन सामग्री • महत्वपूर्ण नोट्स • अभ्यास प्रश्न एवं उत्तर</p>
