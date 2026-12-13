@@ -49,26 +49,33 @@ nav a{
   border-radius:10px;
   text-align:center;
 }
-
-nav a:hover{background:#edf4ff}
-
-@media(max-width:600px){
+@media screen and (max-width:600px){
   .nav-inner{
     display:grid;
     grid-template-columns:1fr 1fr;
     gap:7px;
     padding:10px;
+    white-space:normal;
+    overflow:visible;
   }
-  nav a{
+
+  .nav-inner a{
+    display:block;
+    text-align:center;
     background:#f2f6fc;
     font-size:14px;
     padding:10px 5px;
+    border-radius:10px;
   }
+
   .nav-inner a:last-child{
-    grid-column:1/-1;
+    grid-column:1 / -1;
     background:#e5f0ff;
   }
 }
+nav a:hover{background:#edf4ff}
+
+
 main{padding:26px 0 52px}
 .welcome{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:25px;box-shadow:0 8px 25px #18395a08}
 .welcome h2{margin:0 0 6px;color:var(--navy);font-size:22px}
@@ -128,9 +135,9 @@ footer{text-align:center;padding:24px;color:var(--muted);font-size:13px}
 <div class="nav">
  <nav class="wrap nav-inner" aria-label="Class navigation">
   <a href="#home">Home</a>
-  <a href="#class6">Class 6 • English</a>
-  <a href="#class7">Class 7 • English</a>
-  <a href="#class9">Class 9 • Hindi</a>
+ <a href="#class6">Class 6 – Science</a>
+<a href="#class7">Class 7 – Science</a>
+<a href="class9-science.html">कक्षा 9 – विज्ञान</a>
  </nav>
 </div>
 
