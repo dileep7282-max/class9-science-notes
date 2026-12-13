@@ -3,34 +3,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Class 6, 7 English Medium and Class 9 Hindi Medium Science chapter-wise learning portal with notes, diagrams, practice questions and NCERT solutions.">
+<meta name="description" content="Science Learning Portal for Classes 6, 7 and 9 with chapter-wise notes, diagrams, practice questions and NCERT solutions.">
 <title>Science Learning Portal | Classes 6, 7 & 9</title>
+
 <style>
 :root{
-  --navy:#12365a;--blue:#2463c7;--teal:#159b9b;--ink:#17243a;
-  --muted:#63738a;--bg:#f2f6fc;--line:#dce6f2;--white:#fff;
-  --green:#168457;--purple:#8051b8;--orange:#d87936;
+  --navy:#12365a;
+  --blue:#2463c7;
+  --teal:#159b9b;
+  --ink:#17243a;
+  --muted:#63738a;
+  --bg:#f2f6fc;
+  --line:#dce6f2;
+  --white:#fff;
+  --green:#168457;
+  --purple:#8051b8;
+  --orange:#d87936;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans",sans-serif;line-height:1.6}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Arial,"Noto Sans",sans-serif;
+  line-height:1.6;
+}
 a{color:inherit}
-.hero{background:linear-gradient(120deg,#12365a 0%,#225db4 58%,#159b9b 100%);color:#fff;padding:28px 18px 38px}
-.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
-.topline{display:flex;align-items:center;gap:16px;margin-bottom:22px}
-.teacher-photo{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 5px 18px #001a3a55}
+
+.hero{
+  background:linear-gradient(120deg,#12365a 0%,#225db4 58%,#159b9b 100%);
+  color:#fff;
+  padding:28px 18px 38px;
+}
+.wrap{
+  width:min(1120px,calc(100% - 32px));
+  margin:auto;
+}
+.topline{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-bottom:22px;
+}
+.teacher-photo{
+  width:76px;
+  height:76px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid #fff;
+  box-shadow:0 5px 18px #001a3a55;
+}
 .teacher-details h2{font-size:18px;margin:0}
 .teacher-details p{margin:2px 0;color:#e4efff}
-.tag{display:inline-block;padding:5px 12px;border:1px solid #ffffff65;border-radius:30px;background:#ffffff18;font-size:13px}
-h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:13px 0 8px}
+.tag{
+  display:inline-block;
+  padding:5px 12px;
+  border:1px solid #ffffff65;
+  border-radius:30px;
+  background:#ffffff18;
+  font-size:13px;
+}
+h1{
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.15;
+  margin:13px 0 8px;
+}
 .hero p{margin:0;color:#e7f1ff;font-size:16px}
+
 .nav{
   position:relative;
   z-index:5;
   background:#fff;
   border-bottom:1px solid var(--line);
 }
-
 .nav-inner{
   display:flex;
   gap:10px;
@@ -38,9 +84,7 @@ h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:13px 0 8px}
   justify-content:center;
   flex-wrap:wrap;
   padding:11px 0;
-  white-space:normal;
 }
-
 nav a{
   font-weight:700;
   text-decoration:none;
@@ -49,16 +93,180 @@ nav a{
   border-radius:10px;
   text-align:center;
 }
-@media screen and (max-width:600px){
+nav a:hover{background:#edf4ff}
+
+main{padding:26px 0 52px}
+.welcome{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:20px 22px;
+  margin-bottom:25px;
+  box-shadow:0 8px 25px #18395a08;
+}
+.welcome h2{
+  margin:0 0 6px;
+  color:var(--navy);
+  font-size:22px;
+}
+.welcome p{margin:0;color:#43536a}
+.features{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-top:16px;
+}
+.feature{
+  background:#f7faff;
+  border:1px solid #e3ebf6;
+  border-radius:13px;
+  padding:12px;
+  font-weight:700;
+  color:#29496f;
+}
+.section-head{
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:12px;
+  margin:32px 2px 14px;
+}
+.section-head h2{
+  margin:0;
+  color:var(--navy);
+  font-size:25px;
+}
+.section-head span{color:var(--muted);font-size:13px}
+
+.class-panel{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:20px;
+  margin-bottom:22px;
+  box-shadow:0 8px 24px #18395a08;
+}
+.class-title{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom:16px;
+}
+.class-badge{
+  width:58px;
+  height:58px;
+  flex:0 0 58px;
+  display:grid;
+  place-items:center;
+  border-radius:17px;
+  font-size:24px;
+  font-weight:800;
+}
+.c6 .class-badge{background:#e8f1ff;color:#2463c7}
+.c7 .class-badge{background:#e8f7ef;color:#21834b}
+.c9 .class-badge{background:#f0eaff;color:#8051b8}
+.class-title h2{
+  margin:0;
+  font-size:22px;
+  color:var(--navy);
+}
+.class-title p{
+  margin:2px 0 0;
+  color:var(--muted);
+  font-size:14px;
+}
+.chapter-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:11px;
+}
+.chapter{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-height:76px;
+  padding:12px 14px;
+  background:#fbfdff;
+  border:1px solid var(--line);
+  border-left:4px solid var(--accent,#2463c7);
+  border-radius:13px;
+  text-decoration:none;
+  transition:.15s;
+}
+a.chapter:hover{
+  transform:translateY(-2px);
+  box-shadow:0 7px 18px #19385b12;
+  background:#fff;
+}
+.ch-no{
+  width:40px;
+  height:40px;
+  flex:0 0 40px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  background:color-mix(in srgb,var(--accent,#2463c7) 12%,white);
+  color:var(--accent,#2463c7);
+  font-weight:800;
+}
+.ch-info{min-width:0;flex:1}
+.ch-label{
+  font-size:11px;
+  color:var(--muted);
+  font-weight:700;
+}
+.ch-name{
+  font-size:15px;
+  font-weight:700;
+  line-height:1.35;
+}
+.status{
+  display:inline-block;
+  margin-top:4px;
+  font-size:11px;
+  border-radius:20px;
+  padding:2px 8px;
+  background:#e8f7ef;
+  color:#14764a;
+}
+.status.soon{
+  background:#f0f2f6;
+  color:#68768a;
+}
+.chapter .arrow{
+  font-size:21px;
+  color:var(--accent,#2463c7);
+}
+.notice{
+  margin-top:15px;
+  padding:13px 15px;
+  border:1px solid #d5eadf;
+  background:#f0fbf5;
+  color:#216344;
+  border-radius:13px;
+  font-size:14px;
+}
+footer{
+  text-align:center;
+  padding:24px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+@media(max-width:700px){
+  .features{grid-template-columns:1fr}
+  .chapter-grid{grid-template-columns:1fr}
+  .class-panel{padding:15px}
+  .section-head h2{font-size:22px}
+  .teacher-photo{width:64px;height:64px}
+}
+@media(max-width:600px){
   .nav-inner{
     display:grid;
     grid-template-columns:1fr 1fr;
     gap:7px;
     padding:10px;
-    white-space:normal;
-    overflow:visible;
   }
-
   .nav-inner a{
     display:block;
     text-align:center;
@@ -67,55 +275,16 @@ nav a{
     padding:10px 5px;
     border-radius:10px;
   }
-
   .nav-inner a:last-child{
     grid-column:1 / -1;
     background:#e5f0ff;
   }
 }
-nav a:hover{background:#edf4ff}
-
-
-main{padding:26px 0 52px}
-.welcome{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:25px;box-shadow:0 8px 25px #18395a08}
-.welcome h2{margin:0 0 6px;color:var(--navy);font-size:22px}
-.welcome p{margin:0;color:#43536a}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
-.feature{background:#f7faff;border:1px solid #e3ebf6;border-radius:13px;padding:12px;font-weight:700;color:#29496f}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:32px 2px 14px}
-.section-head h2{margin:0;color:var(--navy);font-size:25px}
-.section-head span{color:var(--muted);font-size:13px}
-.class-panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:22px;box-shadow:0 8px 24px #18395a08}
-.class-title{display:flex;align-items:center;gap:14px;margin-bottom:16px}
-.class-badge{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;border-radius:17px;font-size:24px;font-weight:800}
-.c6 .class-badge{background:#e8f1ff;color:#2463c7}
-.c7 .class-badge{background:#e8f7ef;color:#21834b}
-.c9 .class-badge{background:#f0eaff;color:#8051b8}
-.class-title h2{margin:0;font-size:22px;color:var(--navy)}
-.class-title p{margin:2px 0 0;color:var(--muted);font-size:14px}
-.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-.chapter{display:flex;align-items:center;gap:12px;min-height:76px;padding:12px 14px;background:#fbfdff;border:1px solid var(--line);border-left:4px solid var(--accent,#2463c7);border-radius:13px;text-decoration:none;transition:.15s}
-a.chapter:hover{transform:translateY(-2px);box-shadow:0 7px 18px #19385b12;background:#fff}
-.ch-no{width:40px;height:40px;flex:0 0 40px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent,#2463c7) 12%,white);color:var(--accent,#2463c7);font-weight:800}
-.ch-info{min-width:0;flex:1}
-.ch-label{font-size:11px;color:var(--muted);font-weight:700}
-.ch-name{font-size:15px;font-weight:700;line-height:1.35}
-.status{display:inline-block;margin-top:4px;font-size:11px;border-radius:20px;padding:2px 8px;background:#e8f7ef;color:#14764a}
-.status.soon{background:#f0f2f6;color:#68768a}
-.chapter.disabled{cursor:default;opacity:.92}
-.chapter .arrow{font-size:21px;color:var(--accent,#2463c7)}
-.notice{margin-top:15px;padding:13px 15px;border:1px solid #f0dfa6;background:#fff8df;color:#69531b;border-radius:13px;font-size:14px}
-footer{text-align:center;padding:24px;color:var(--muted);font-size:13px}
-@media(max-width:700px){
- .features{grid-template-columns:1fr}
- .chapter-grid{grid-template-columns:1fr}
- .class-panel{padding:15px}
- .section-head h2{font-size:22px}
- .teacher-photo{width:64px;height:64px}
-}
 </style>
 </head>
+
 <body>
+
 <header class="hero">
  <div class="wrap">
   <div class="topline">
@@ -135,125 +304,377 @@ footer{text-align:center;padding:24px;color:var(--muted);font-size:13px}
 <div class="nav">
  <nav class="wrap nav-inner" aria-label="Class navigation">
   <a href="#home">Home</a>
- <a href="#class6">Class 6 – Science</a>
-<a href="#class7">Class 7 – Science</a>
-<a href="class9-science.html">कक्षा 9 – विज्ञान</a>
+  <a href="#class6">Class 6 – Science</a>
+  <a href="#class7">Class 7 – Science</a>
+  <a href="#class9">कक्षा 9 – विज्ञान</a>
  </nav>
 </div>
 
 <main class="wrap" id="home">
- <section class="welcome">
-  <h2>Welcome, Students!</h2>
-  <p>Choose your class below to explore Science chapter by chapter. Each chapter page will provide student-friendly learning material, including short notes, labelled diagrams, important terms, practice questions and textbook exercise answers.</p>
-  <div class="features">
-   <div class="feature">📘 Easy-to-understand Notes</div>
-   <div class="feature">🧪 Diagrams &amp; Science Concepts</div>
-   <div class="feature">✍️ Practice &amp; NCERT Questions</div>
-  </div>
- </section>
 
- <div class="section-head"><h2>Choose Your Class</h2><span>Science Study Material</span></div>
+<section class="welcome">
+ <h2>Welcome, Students!</h2>
+ <p>Choose your class below to explore Science chapter by chapter. Each chapter page provides student-friendly learning material, including short notes, labelled diagrams, important terms, practice questions and textbook exercise answers.</p>
+ <div class="features">
+  <div class="feature">📘 Easy-to-understand Notes</div>
+  <div class="feature">🧪 Diagrams &amp; Science Concepts</div>
+  <div class="feature">✍️ Practice &amp; NCERT Questions</div>
+ </div>
+</section>
 
- <section class="class-panel c6" id="class6">
-  <div class="class-title">
-   <div class="class-badge">06</div>
-   <div><h2>Class 6 – Science</h2><p>English Medium • NCERT Curiosity</p></div>
+<div class="section-head">
+ <h2>Choose Your Class</h2>
+ <span>Science Study Material</span>
+</div>
+
+<!-- CLASS 6 -->
+<section class="class-panel c6" id="class6">
+ <div class="class-title">
+  <div class="class-badge">06</div>
+  <div>
+   <h2>Class 6 – Science</h2>
+   <p>English Medium • NCERT Curiosity</p>
   </div>
-  <div class="chapter-grid">
-   <a class="chapter" href="class6-chapter-01.html" style="--accent:#2463c7">
-  <div class="ch-no">01</div>
-  <div class="ch-info">
+ </div>
+
+ <div class="chapter-grid">
+
+  <a class="chapter" href="class6-chapter-01.html" style="--accent:#2463c7">
+   <div class="ch-no">01</div>
+   <div class="ch-info">
     <div class="ch-label">CHAPTER 01</div>
     <div class="ch-name">The Wonderful World of Science</div>
     <span class="status">Notes Available • Open →</span>
-  </div>
-</a>
+   </div>
+  </a>
 
-<a class="chapter" href="class6-chapter-02.html" style="--accent:#159b9b">
-  <div class="ch-no">02</div>
-  <div class="ch-info">
+  <a class="chapter" href="class6-chapter-02.html" style="--accent:#159b9b">
+   <div class="ch-no">02</div>
+   <div class="ch-info">
     <div class="ch-label">CHAPTER 02</div>
     <div class="ch-name">Diversity in the Living World</div>
     <span class="status">Notes Available • Open →</span>
-  </div>
-</a>
+   </div>
+  </a>
 
-<a class="chapter" href="class6-chapter-03.html" style="--accent:#d87936">
-  <div class="ch-no">03</div>
-  <div class="ch-info">
+  <a class="chapter" href="class6-chapter-03.html" style="--accent:#d87936">
+   <div class="ch-no">03</div>
+   <div class="ch-info">
     <div class="ch-label">CHAPTER 03</div>
     <div class="ch-name">Mindful Eating: A Path to a Healthy Body</div>
     <span class="status">Notes Available • Open →</span>
-  </div>
-</a>
+   </div>
+  </a>
 
-<a class="chapter" href="class6-chapter-04.html" style="--accent:#8051b8">
-  <div class="ch-no">04</div>
-  <div class="ch-info">
+  <a class="chapter" href="class6-chapter-04.html" style="--accent:#8051b8">
+   <div class="ch-no">04</div>
+   <div class="ch-info">
     <div class="ch-label">CHAPTER 04</div>
     <div class="ch-name">Exploring Magnets</div>
     <span class="status">Notes Available • Open →</span>
-  </div>
-</a>
+   </div>
+  </a>
 
-<a class="chapter" href="class6-chapter-05.html" style="--accent:#21834b">
-  <div class="ch-no">05</div>
-  <div class="ch-info">
+  <a class="chapter" href="class6-chapter-05.html" style="--accent:#21834b">
+   <div class="ch-no">05</div>
+   <div class="ch-info">
     <div class="ch-label">CHAPTER 05</div>
     <div class="ch-name">Measurement of Length and Motion</div>
     <span class="status">Notes Available • Open →</span>
-  </div>
-</a>
-   <div class="chapter disabled" style="--accent:#2463c7"><div class="ch-no">06</div><div class="ch-info"><div class="ch-label">CHAPTER 06</div><div class="ch-name">Materials Around Us</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#159b9b"><div class="ch-no">07</div><div class="ch-info"><div class="ch-label">CHAPTER 07</div><div class="ch-name">Temperature and its Measurement</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#d87936"><div class="ch-no">08</div><div class="ch-info"><div class="ch-label">CHAPTER 08</div><div class="ch-name">A Journey through States of Water</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#8051b8"><div class="ch-no">09</div><div class="ch-info"><div class="ch-label">CHAPTER 09</div><div class="ch-name">Methods of Separation in Everyday Life</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#21834b"><div class="ch-no">10</div><div class="ch-info"><div class="ch-label">CHAPTER 10</div><div class="ch-name">Living Creatures: Exploring their Characteristics</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#2463c7"><div class="ch-no">11</div><div class="ch-info"><div class="ch-label">CHAPTER 11</div><div class="ch-name">Nature’s Treasures</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#159b9b"><div class="ch-no">12</div><div class="ch-info"><div class="ch-label">CHAPTER 12</div><div class="ch-name">Beyond Earth</div><span class="status soon">Notes coming soon</span></div></div>
-  </div>
-  <div class="notice">📘 Class 6 English Medium chapter-wise notes and learning activities will be added here progressively.</div>
- </section>
+   </div>
+  </a>
 
- <section class="class-panel c7" id="class7">
-  <div class="class-title">
-   <div class="class-badge">07</div>
-   <div><h2>Class 7 – Science</h2><p>English Medium • NCERT Curiosity</p></div>
-  </div>
-  <div class="chapter-grid">
-   <div class="chapter disabled" style="--accent:#21834b"><div class="ch-no">01</div><div class="ch-info"><div class="ch-label">CHAPTER 01</div><div class="ch-name">The Ever-Evolving World of Science</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#d87936"><div class="ch-no">02</div><div class="ch-info"><div class="ch-label">CHAPTER 02</div><div class="ch-name">Exploring Substances: Acidic, Basic, and Neutral</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#2463c7"><div class="ch-no">03</div><div class="ch-info"><div class="ch-label">CHAPTER 03</div><div class="ch-name">Electricity: Circuits and their Components</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#8051b8"><div class="ch-no">04</div><div class="ch-info"><div class="ch-label">CHAPTER 04</div><div class="ch-name">The World of Metals and Non-metals</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#159b9b"><div class="ch-no">05</div><div class="ch-info"><div class="ch-label">CHAPTER 05</div><div class="ch-name">Changes Around Us: Physical and Chemical</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#d87936"><div class="ch-no">06</div><div class="ch-info"><div class="ch-label">CHAPTER 06</div><div class="ch-name">Adolescence: A Stage of Growth and Change</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#2463c7"><div class="ch-no">07</div><div class="ch-info"><div class="ch-label">CHAPTER 07</div><div class="ch-name">Heat Transfer in Nature</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#21834b"><div class="ch-no">08</div><div class="ch-info"><div class="ch-label">CHAPTER 08</div><div class="ch-name">Measurement of Time and Motion</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#8051b8"><div class="ch-no">09</div><div class="ch-info"><div class="ch-label">CHAPTER 09</div><div class="ch-name">Life Processes in Animals</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#159b9b"><div class="ch-no">10</div><div class="ch-info"><div class="ch-label">CHAPTER 10</div><div class="ch-name">Life Processes in Plants</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#d87936"><div class="ch-no">11</div><div class="ch-info"><div class="ch-label">CHAPTER 11</div><div class="ch-name">Light: Shadows and Reflections</div><span class="status soon">Notes coming soon</span></div></div>
-   <div class="chapter disabled" style="--accent:#2463c7"><div class="ch-no">12</div><div class="ch-info"><div class="ch-label">CHAPTER 12</div><div class="ch-name">Earth, Moon, and the Sun</div><span class="status soon">Notes coming soon</span></div></div>
-  </div>
-  <div class="notice">📗 Class 7 English Medium chapter-wise notes, diagrams and practice material will be added here progressively.</div>
- </section>
+  <a class="chapter" href="class6-chapter-06.html" style="--accent:#2463c7">
+   <div class="ch-no">06</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 06</div>
+    <div class="ch-name">Materials Around Us</div>
+    <span class="status">Notes Available • Open →</span>
+   </div>
+  </a>
 
- <section class="class-panel c9" id="class9">
-  <div class="class-title">
-   <div class="class-badge">09</div>
-   <div><h2>Class 9 – Science</h2><p>Hindi Medium • Chapter-wise Study Material</p></div>
+  <a class="chapter" href="class6-chapter-07.html" style="--accent:#159b9b">
+   <div class="ch-no">07</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 07</div>
+    <div class="ch-name">Temperature and its Measurement</div>
+    <span class="status">Notes Available • Open →</span>
+   </div>
+  </a>
+
+  <a class="chapter" href="class6-chapter-08.html" style="--accent:#d87936">
+   <div class="ch-no">08</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 08</div>
+    <div class="ch-name">A Journey through States of Water</div>
+    <span class="status">Notes Available • Open →</span>
+   </div>
+  </a>
+
+  <a class="chapter" href="class6-chapter-09.html" style="--accent:#8051b8">
+   <div class="ch-no">09</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 09</div>
+    <div class="ch-name">Methods of Separation in Everyday Life</div>
+    <span class="status">Notes Available • Open →</span>
+   </div>
+  </a>
+
+  <a class="chapter" href="class6-chapter-10.html" style="--accent:#21834b">
+   <div class="ch-no">10</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 10</div>
+    <div class="ch-name">Living Creatures: Exploring their Characteristics</div>
+    <span class="status">Notes Available • Open →</span>
+   </div>
+  </a>
+
+  <a class="chapter" href="class6-chapter-11.html" style="--accent:#2463c7">
+   <div class="ch-no">11</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 11</div>
+    <div class="ch-name">Nature’s Treasures</div>
+    <span class="status">Notes Available • Open →</span>
+   </div>
+  </a>
+
+  <a class="chapter" href="class6-chapter-12.html" style="--accent:#159b9b">
+   <div class="ch-no">12</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 12</div>
+    <div class="ch-name">Beyond Earth</div>
+    <span class="status">Notes Available • Open →</span>
+   </div>
+  </a>
+
+ </div>
+
+ <div class="notice">
+  📘 All 12 Class 6 Science chapter notes are available. Click any chapter to study.
+ </div>
+</section>
+
+<!-- CLASS 7 -->
+<section class="class-panel c7" id="class7">
+ <div class="class-title">
+  <div class="class-badge">07</div>
+  <div>
+   <h2>Class 7 – Science</h2>
+   <p>English Medium • NCERT Curiosity</p>
   </div>
-  <div class="chapter-grid">
-   <a class="chapter" href="adhyay7.html" style="--accent:#d64b45"><div class="ch-no">07</div><div class="ch-info"><div class="ch-label">अध्याय 7</div><div class="ch-name">कार्य, ऊर्जा एवं सरल मशीनें</div><span class="status">नोट्स उपलब्ध • खोलें</span></div><span class="arrow">›</span></a>
-   <a class="chapter" href="parmanu.html" style="--accent:#8b4db2"><div class="ch-no">08</div><div class="ch-info"><div class="ch-label">अध्याय 8</div><div class="ch-name">एक यात्रा — परमाणु के भीतर</div><span class="status">नोट्स उपलब्ध • खोलें</span></div><span class="arrow">›</span></a>
-   <a class="chapter" href="chapter-09.html" style="--accent:#4e9a55"><div class="ch-no">09</div><div class="ch-info"><div class="ch-label">अध्याय 9</div><div class="ch-name">द्रव्य का परमाण्विक आधार</div><span class="status">नोट्स उपलब्ध • खोलें</span></div><span class="arrow">›</span></a>
-   <a class="chapter" href="class9_science_ch10_dhwani_hindi.html" style="--accent:#8b4db2"><div class="ch-no">10</div><div class="ch-info"><div class="ch-label">अध्याय 10</div><div class="ch-name">ध्वनि तरंगें — अभिलक्षण एवं अनुप्रयोग</div><span class="status">नोट्स उपलब्ध • खोलें</span></div><span class="arrow">›</span></a>
-   <a class="chapter" href="chapter-11-janan-hindi.html" style="--accent:#d64b45"><div class="ch-no">11</div><div class="ch-info"><div class="ch-label">अध्याय 11</div><div class="ch-name">जनन – जीवन की निरंतरता</div><span class="status">नोट्स उपलब्ध • खोलें</span></div><span class="arrow">›</span></a>
-   <a class="chapter" href="chapter-12-jeevjagat-hindi.html" style="--accent:#4e9a55"><div class="ch-no">12</div><div class="ch-info"><div class="ch-label">अध्याय 12</div><div class="ch-name">जीवजगत का स्वरूप – विविधता एवं वर्गीकरण</div><span class="status">नोट्स उपलब्ध • खोलें</span></div><span class="arrow">›</span></a>
-   <a class="chapter" href="chapter-13-prithvi-ek-tantra-hindi.html" style="--accent:#2585c6"><div class="ch-no">13</div><div class="ch-info"><div class="ch-label">अध्याय 13</div><div class="ch-name">पृथ्वी एक तंत्र – ऊर्जा, द्रव्य और जीवन</div><span class="status">नोट्स उपलब्ध • खोलें</span></div><span class="arrow">›</span></a>
+ </div>
+
+ <div class="chapter-grid">
+
+  <div class="chapter disabled" style="--accent:#21834b">
+   <div class="ch-no">01</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 01</div>
+    <div class="ch-name">The Ever-Evolving World of Science</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
   </div>
-  <div class="notice">📚 कक्षा 9 के उपलब्ध हिंदी नोट्स, चित्र और प्रश्न-उत्तर संबंधित अध्याय पर क्लिक करके पढ़ें।</div>
- </section>
+
+  <div class="chapter disabled" style="--accent:#d87936">
+   <div class="ch-no">02</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 02</div>
+    <div class="ch-name">Exploring Substances: Acidic, Basic, and Neutral</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#2463c7">
+   <div class="ch-no">03</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 03</div>
+    <div class="ch-name">Electricity: Circuits and their Components</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#8051b8">
+   <div class="ch-no">04</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 04</div>
+    <div class="ch-name">The World of Metals and Non-metals</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#159b9b">
+   <div class="ch-no">05</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 05</div>
+    <div class="ch-name">Changes Around Us: Physical and Chemical</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#d87936">
+   <div class="ch-no">06</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 06</div>
+    <div class="ch-name">Adolescence: A Stage of Growth and Change</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#2463c7">
+   <div class="ch-no">07</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 07</div>
+    <div class="ch-name">Heat Transfer in Nature</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#21834b">
+   <div class="ch-no">08</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 08</div>
+    <div class="ch-name">Measurement of Time and Motion</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#8051b8">
+   <div class="ch-no">09</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 09</div>
+    <div class="ch-name">Life Processes in Animals</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#159b9b">
+   <div class="ch-no">10</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 10</div>
+    <div class="ch-name">Life Processes in Plants</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#d87936">
+   <div class="ch-no">11</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 11</div>
+    <div class="ch-name">Light: Shadows and Reflections</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+  <div class="chapter disabled" style="--accent:#2463c7">
+   <div class="ch-no">12</div>
+   <div class="ch-info">
+    <div class="ch-label">CHAPTER 12</div>
+    <div class="ch-name">Earth, Moon, and the Sun</div>
+    <span class="status soon">Notes coming soon</span>
+   </div>
+  </div>
+
+ </div>
+
+ <div class="notice">
+  📗 Class 7 Science chapter-wise notes, diagrams and practice material will be added here.
+ </div>
+</section>
+
+<!-- CLASS 9 -->
+<section class="class-panel c9" id="class9">
+ <div class="class-title">
+  <div class="class-badge">09</div>
+  <div>
+   <h2>कक्षा 9 – विज्ञान</h2>
+   <p>हिंदी माध्यम • अध्यायवार अध्ययन सामग्री</p>
+  </div>
+ </div>
+
+ <div class="chapter-grid">
+
+  <a class="chapter" href="adhyay7.html" style="--accent:#d64b45">
+   <div class="ch-no">07</div>
+   <div class="ch-info">
+    <div class="ch-label">अध्याय 7</div>
+    <div class="ch-name">कार्य, ऊर्जा एवं सरल मशीनें</div>
+    <span class="status">नोट्स उपलब्ध • खोलें</span>
+   </div>
+   <span class="arrow">›</span>
+  </a>
+
+  <a class="chapter" href="parmanu.html" style="--accent:#8b4db2">
+   <div class="ch-no">08</div>
+   <div class="ch-info">
+    <div class="ch-label">अध्याय 8</div>
+    <div class="ch-name">एक यात्रा — परमाणु के भीतर</div>
+    <span class="status">नोट्स उपलब्ध • खोलें</span>
+   </div>
+   <span class="arrow">›</span>
+  </a>
+
+  <a class="chapter" href="chapter-09.html" style="--accent:#4e9a55">
+   <div class="ch-no">09</div>
+   <div class="ch-info">
+    <div class="ch-label">अध्याय 9</div>
+    <div class="ch-name">द्रव्य का परमाण्विक आधार</div>
+    <span class="status">नोट्स उपलब्ध • खोलें</span>
+   </div>
+   <span class="arrow">›</span>
+  </a>
+
+  <a class="chapter" href="class9_science_ch10_dhwani_hindi.html" style="--accent:#8b4db2">
+   <div class="ch-no">10</div>
+   <div class="ch-info">
+    <div class="ch-label">अध्याय 10</div>
+    <div class="ch-name">ध्वनि तरंगें — अभिलक्षण एवं अनुप्रयोग</div>
+    <span class="status">नोट्स उपलब्ध • खोलें</span>
+   </div>
+   <span class="arrow">›</span>
+  </a>
+
+  <a class="chapter" href="chapter-11-janan-hindi.html" style="--accent:#d64b45">
+   <div class="ch-no">11</div>
+   <div class="ch-info">
+    <div class="ch-label">अध्याय 11</div>
+    <div class="ch-name">जनन – जीवन की निरंतरता</div>
+    <span class="status">नोट्स उपलब्ध • खोलें</span>
+   </div>
+   <span class="arrow">›</span>
+  </a>
+
+  <a class="chapter" href="chapter-12-jeevjagat-hindi.html" style="--accent:#4e9a55">
+   <div class="ch-no">12</div>
+   <div class="ch-info">
+    <div class="ch-label">अध्याय 12</div>
+    <div class="ch-name">जीवजगत का स्वरूप – विविधता एवं वर्गीकरण</div>
+    <span class="status">नोट्स उपलब्ध • खोलें</span>
+   </div>
+   <span class="arrow">›</span>
+  </a>
+
+  <a class="chapter" href="chapter-13-prithvi-ek-tantra-hindi.html" style="--accent:#2585c6">
+   <div class="ch-no">13</div>
+   <div class="ch-info">
+    <div class="ch-label">अध्याय 13</div>
+    <div class="ch-name">पृथ्वी एक तंत्र – ऊर्जा, द्रव्य और जीवन</div>
+    <span class="status">नोट्स उपलब्ध • खोलें</span>
+   </div>
+   <span class="arrow">›</span>
+  </a>
+
+ </div>
+
+ <div class="notice">
+  📚 कक्षा 9 के उपलब्ध हिंदी नोट्स, चित्र और प्रश्न-उत्तर संबंधित अध्याय पर क्लिक करके पढ़ें।
+ </div>
+</section>
+
 </main>
-<footer>Dileep Kumar (TGT N.Sc) • Science Learning Portal • Chapter-wise Learning Resources</footer>
+
+<footer>
+ Dileep Kumar (TGT N.Sc) • Science Learning Portal • Chapter-wise Learning Resources
+</footer>
+
 </body>
 </html>
