@@ -1,1 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 7 Science Chapter 3 - Electricity: Circuits and their Components</title>
 
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f2f6fc;color:#26344a;line-height:1.7}
+header{background:linear-gradient(135deg,#123b70,#1684a5);color:white;text-align:center;padding:32px 16px}
+header h1{font-size:29px;margin:7px 0}
+header p{margin:5px;color:#e4f5ff}
+.container{max-width:1050px;margin:auto;padding:16px}
+.card{background:white;padding:22px;margin:18px 0;border-radius:15px;box-shadow:0 3px 12px rgba(0,0,0,.07)}
+h2{color:#145b8b;border-bottom:2px solid #d7eaf5;padding-bottom:7px;font-size:23px}
+h3{color:#176b91}
+p{margin:9px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.topic{background:#f2f9fd;border:1px solid #d5e9f4;padding:15px;border-radius:12px}
+.highlight{background:#eaf6fc;border-left:5px solid #1684a5;padding:14px;border-radius:8px;margin:12px 0}
+.warning{background:#fff4e8;border-left:5px solid #e58b28;padding:14px;border-radius:8px;margin:12px 0}
+.note{background:#f0f5ff;border-left:5px solid #527ac7;padding:13px;border-radius:8px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{border:1px solid #d8e4ec;padding:10px;text-align:left}
+th{background:#e4f2f9;color:#145b8b}
+tr:nth-child(even){background:#f8fbfd}
+.diagram{background:#f7fbff;border:1px solid #dceaf3;padding:15px;border-radius:12px;margin:14px 0;text-align:center}
+.diagram svg{max-width:100%;height:auto}
+.flow{display:flex;flex-direction:column;align-items:center;gap:9px}
+.flowbox{background:#e9f5fb;border:1px solid #b8d9e9;padding:12px 18px;border-radius:10px;text-align:center;width:100%;max-width:500px;font-weight:bold}
+.arrow{font-size:23px;color:#1684a5}
+.answer{background:#f5f9ff;padding:14px;border-radius:9px;margin:13px 0;border-left:4px solid #527ac7}
+.quiz-q{padding:15px;border:1px solid #dce7ef;border-radius:10px;margin:14px 0;background:#fbfdff}
+.quiz-q label{display:block;padding:5px;cursor:pointer}
+button{background:#176b91;color:white;border:0;border-radius:8px;padding:12px 20px;font-size:16px;cursor:pointer;margin:8px 5px}
+button:hover{background:#104b6c}
+#quizResult{font-weight:bold;margin-top:15px;font-size:18px}
+.small{font-size:14px;color:#65778a}
+footer{text-align:center;background:#123b70;color:white;padding:18px;margin-top:30px}
+@media(max-width:600px){
+ header h1{font-size:23px}
+ .card{padding:16px}
+ h2{font-size:21px}
+ table{font-size:13px}
+ th,td{padding:7px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<p>CURIOSITY | TEXTBOOK OF SCIENCE | GRADE 7</p>
+<h1>Chapter 3</h1>
+<h1>Electricity: Circuits and their Components</h1>
+<p>Understand cells, batteries, lamps, switches and electrical circuits</p>
+</header>
+
+<main class="container">
+
+<section class="card">
+<h2>1. Introduction</h2>
+<p>Electricity is used in many areas of our daily life, such as cooking, lighting, transportation, heating, cooling, entertainment and communication.</p>
+<p>Electricity can be generated in different ways, including by windmills, solar panels, falling water and power plants using fuels such as coal or natural gas.</p>
+<div class="grid">
+<div class="topic"><h3>🏠 At Home</h3><p>Fans, lights, refrigerators, televisions and electric kettles.</p></div>
+<div class="topic"><h3>🏭 In Industries</h3><p>Machines, motors, cranes and other equipment.</p></div>
+<div class="topic"><h3>🚆 Transportation</h3><p>Electric trains, lifts and escalators.</p></div>
+<div class="topic"><h3>📱 Communication</h3><p>Mobile phones, computers and the internet.</p></div>
+</div>
+<div class="warning">
+<strong>Safety Alert:</strong> Never perform experiments using electricity from wall sockets or mains supply. For school activities, use only suitable cells or batteries under teacher supervision. Never touch switches or plugs with wet hands.
+</div>
+</section>
+
+<section class="card">
+<h2>2. A Torchlight</h2>
+<p>A torchlight, also called a torch or flashlight, is a common device that uses electrical energy to produce light.</p>
+<p>A torch generally contains:</p>
+<ul>
+<li>One or more electric cells.</li>
+<li>An electric lamp or LED.</li>
+<li>A switch.</li>
+<li>Connecting metal parts that complete the circuit.</li>
+</ul>
+<div class="highlight">
+The torch lamp glows when the switch completes the electrical path. When the switch breaks the path, the lamp does not glow.
+</div>
+</section>
+
+<section class="card">
+<h2>3. Electric Cell</h2>
+<p>An electric cell is a portable source of electrical energy. It has two terminals:</p>
+<div class="grid">
+<div class="topic">
+<h3>Positive Terminal (+)</h3>
+<p>The small protruding metal cap of a common electric cell.</p>
+</div>
+<div class="topic">
+<h3>Negative Terminal (−)</h3>
+<p>The flat metal disc at the other end of the cell.</p>
+</div>
+</div>
+<div class="diagram">
+<svg viewBox="0 0 520 150" role="img" aria-label="Electric cell showing positive and negative terminals">
+<rect x="90" y="48" width="330" height="58" rx="15" fill="#d8e1e9" stroke="#536579" stroke-width="3"/>
+<rect x="420" y="65" width="22" height="24" rx="4" fill="#aebbc8" stroke="#536579" stroke-width="2"/>
+<rect x="75" y="62" width="15" height="30" rx="3" fill="#aebbc8" stroke="#536579" stroke-width="2"/>
+<text x="255" y="83" font-size="19" text-anchor="middle" fill="#25364a">ELECTRIC CELL</text>
+<text x="430" y="35" font-size="17" text-anchor="middle" fill="#1684a5">Positive (+)</text>
+<text x="75" y="35" font-size="17" text-anchor="middle" fill="#1684a5">Negative (−)</text>
+</svg>
+<p class="small">Schematic illustration of an electric cell and its two terminals.</p>
+</div>
+</section>
+
+<section class="card">
+<h2>4. Battery</h2>
+<p>A combination of two or more electric cells is called a battery.</p>
+<ul>
+<li>In a battery, the positive terminal of one cell is connected to the negative terminal of the next cell.</li>
+<li>A battery can provide energy to a circuit for a longer time and/or more energy.</li>
+<li>Cells must be placed in the correct direction in a torch or battery holder.</li>
+</ul>
+<div class="diagram">
+<svg viewBox="0 0 520 155" role="img" aria-label="Two cells connected to form a battery">
+<g stroke="#d44b35" stroke-width="5" stroke-linecap="round">
+<line x1="90" y1="48" x2="90" y2="108"/>
+<line x1="108" y1="36" x2="108" y2="120"/>
+<line x1="210" y1="48" x2="210" y2="108"/>
+<line x1="228" y1="36" x2="228" y2="120"/>
+</g>
+<g fill="#24364a" font-size="16">
+<text x="83" y="27">−</text><text x="104" y="27">+</text>
+<text x="203" y="27">−</text><text x="224" y="27">+</text>
+<text x="155" y="145" text-anchor="middle">Two electric cells</text>
+</g>
+<path d="M108 78 H210" stroke="#1684a5" stroke-width="3" fill="none"/>
+<text x="345" y="72" font-size="18" fill="#145b8b">Battery</text>
+<text x="345" y="98" font-size="14" fill="#526477">Combination of cells</text>
+</svg>
+<p class="small">Simplified illustration of cells connected in series.</p>
+</div>
+</section>
+
+<section class="card">
+<h2>5. Electric Lamps</h2>
+
+<h3>A. Incandescent Lamp</h3>
+<p>An incandescent lamp has a thin wire inside its glass bulb. This thin wire is called the <strong>filament</strong>.</p>
+<ul>
+<li>The filament is attached to two thicker supporting wires.</li>
+<li>The two supporting wires connect to the two terminals of the lamp.</li>
+<li>When electric current passes through the filament, it becomes hot and glows to produce light.</li>
+<li>A broken filament prevents current from flowing. Such a lamp is called a fused lamp.</li>
+</ul>
+<div class="diagram">
+<svg viewBox="0 0 400 190" role="img" aria-label="Incandescent bulb with filament">
+<path d="M145 35 Q200 -5 255 35 Q280 70 245 110 L235 125 L165 125 L155 110 Q120 70 145 35Z" fill="#fff6d7" stroke="#64788a" stroke-width="3"/>
+<path d="M165 125 L170 145 L230 145 L235 125" fill="#a9b7c3" stroke="#64788a" stroke-width="3"/>
+<path d="M180 115 L185 70 L195 85 L205 70 L215 115" fill="none" stroke="#d66b27" stroke-width="3"/>
+<line x1="180" y1="115" x2="180" y2="145" stroke="#64788a" stroke-width="3"/>
+<line x1="220" y1="115" x2="220" y2="145" stroke="#64788a" stroke-width="3"/>
+<text x="200" y="20" text-anchor="middle" font-size="15" fill="#145b8b">Glass bulb</text>
+<text x="270" y="78" font-size="15" fill="#145b8b">Filament</text>
+<line x1="260" y1="82" x2="211" y2="82" stroke="#145b8b" stroke-width="1.5"/>
+<text x="200" y="174" text-anchor="middle" font-size="14" fill="#526477">Simplified incandescent lamp</text>
+</svg>
+</div>
+
+<h3>B. LED Lamp</h3>
+<p>LED stands for <strong>Light Emitting Diode</strong>. Many modern torches use LED lamps instead of incandescent lamps.</p>
+<ul>
+<li>An LED does not have a filament.</li>
+<li>It has two terminals.</li>
+<li>The longer wire is the positive terminal.</li>
+<li>The shorter wire is the negative terminal.</li>
+<li>An LED allows current to pass through it in only one direction.</li>
+<li>It glows when connected with the correct polarity.</li>
+</ul>
+<div class="diagram">
+<svg viewBox="0 0 440 145" role="img" aria-label="LED showing longer positive and shorter negative terminals">
+<path d="M150 35 L150 85 L205 60 Z" fill="#e5f4ff" stroke="#176b91" stroke-width="3"/>
+<line x1="210" y1="30" x2="210" y2="90" stroke="#176b91" stroke-width="4"/>
+<line x1="90" y1="60" x2="150" y2="60" stroke="#176b91" stroke-width="3"/>
+<line x1="210" y1="60" x2="300" y2="60" stroke="#176b91" stroke-width="3"/>
+<path d="M175 24 L190 8 M190 8 L184 10 M190 8 L188 15" stroke="#e0a52e" stroke-width="2" fill="none"/>
+<path d="M195 28 L210 12 M210 12 L204 14 M210 12 L208 19" stroke="#e0a52e" stroke-width="2" fill="none"/>
+<text x="100" y="110" font-size="15" fill="#145b8b" text-anchor="middle">Positive (+)</text>
+<text x="100" y="130" font-size="13" fill="#526477" text-anchor="middle">Longer wire</text>
+<text x="300" y="110" font-size="15" fill="#145b8b" text-anchor="middle">Negative (−)</text>
+<text x="300" y="130" font-size="13" fill="#526477" text-anchor="middle">Shorter wire</text>
+</svg>
+</div>
+</section>
+
+<section class="card">
+<h2>6. An Electrical Circuit</h2>
+<p>An electrical circuit is a complete path through which electric current can flow.</p>
+<div class="highlight">
+<strong>Important:</strong> A lamp glows only when the circuit is complete and electric current passes through it.
+</div>
+<h3>Closed Circuit</h3>
+<p>A closed circuit provides a complete path for current. The lamp glows.</p>
+<h3>Open Circuit</h3>
+<p>An open circuit has a break or gap in its path. Current cannot flow through the complete circuit, so the lamp does not glow.</p>
+
+<div class="grid">
+<div class="diagram">
+<strong>Closed Circuit</strong>
+<svg viewBox="0 0 300 160" role="img" aria-label="Closed circuit with cell and lamp">
+<path d="M45 35 H130 M170 35 H255 V125 H45 V35" stroke="#176b91" stroke-width="4" fill="none"/>
+<circle cx="150" cy="35" r="20" fill="#fff5d8" stroke="#176b91" stroke-width="3"/>
+<path d="M138 23 L162 47 M162 23 L138 47" stroke="#176b91" stroke-width="3"/>
+<line x1="125" y1="125" x2="125" y2="103" stroke="#176b91" stroke-width="4"/>
+<line x1="140" y1="117" x2="140" y2="109" stroke="#176b91" stroke-width="2"/>
+<path d="M140 113 H255" stroke="#176b91" stroke-width="4"/>
+<text x="150" y="155" text-anchor="middle" font-size="13" fill="#16834d">Lamp glows</text>
+</svg>
+</div>
+<div class="diagram">
+<strong>Open Circuit</strong>
+<svg viewBox="0 0 300 160" role="img" aria-label="Open circuit with a gap">
+<path d="M45 35 H130 M170 35 H255 V125 H45 V35" stroke="#176b91" stroke-width="4" fill="none"/>
+<circle cx="150" cy="35" r="20" fill="#fff" stroke="#176b91" stroke-width="3"/>
+<path d="M138 23 L162 47 M162 23 L138 47" stroke="#176b91" stroke-width="3"/>
+<line x1="125" y1="125" x2="125" y2="103" stroke="#176b91" stroke-width="4"/>
+<line x1="140" y1="117" x2="140" y2="109" stroke="#176b91" stroke-width="2"/>
+<path d="M140 113 H175 M195 113 H255" stroke="#176b91" stroke-width="4"/>
+<text x="185" y="101" text-anchor="middle" font-size="12" fill="#c45b35">Gap</text>
+<text x="150" y="155" text-anchor="middle" font-size="13" fill="#c45b35">Lamp does not glow</text>
+</svg>
+</div>
+</div>
+</section>
+
+<section class="card">
+<h2>7. Direction of Electric Current</h2>
+<p>The direction of electric current in an electrical circuit is taken to be from the positive terminal to the negative terminal of the electric cell.</p>
+<ul>
+<li>In an incandescent lamp, either terminal can be connected to the positive or negative terminal of the cell.</li>
+<li>The incandescent lamp glows as long as the circuit is complete.</li>
+<li>An LED works only when its positive and negative terminals are connected correctly.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>8. Electric Switch</h2>
+<p>A switch is a simple device that either completes or breaks an electrical circuit.</p>
+<div class="grid">
+<div class="topic">
+<h3>ON Position</h3>
+<p>The switch closes the gap and completes the circuit. Current flows and the lamp glows.</p>
+</div>
+<div class="topic">
+<h3>OFF Position</h3>
+<p>The switch opens the circuit. Current cannot flow through the complete path and the lamp does not glow.</p>
+</div>
+</div>
+<div class="diagram">
+<svg viewBox="0 0 460 170" role="img" aria-label="Switch in ON and OFF positions">
+<g transform="translate(15,10)">
+<text x="95" y="20" text-anchor="middle" font-size="18" fill="#145b8b">ON</text>
+<line x1="30" y1="85" x2="75" y2="85" stroke="#176b91" stroke-width="4"/>
+<line x1="75" y1="85" x2="165" y2="85" stroke="#176b91" stroke-width="4"/>
+<circle cx="75" cy="85" r="6" fill="#176b91"/>
+<circle cx="165" cy="85" r="6" fill="#176b91"/>
+<line x1="75" y1="85" x2="165" y2="85" stroke="#16834d" stroke-width="5"/>
+<text x="95" y="120" text-anchor="middle" font-size="13" fill="#526477">Closed path</text>
+</g>
+<g transform="translate(240,10)">
+<text x="95" y="20" text-anchor="middle" font-size="18" fill="#145b8b">OFF</text>
+<line x1="30" y1="85" x2="75" y2="85" stroke="#176b91" stroke-width="4"/>
+<line x1="165" y1="85" x2="210" y2="85" stroke="#176b91" stroke-width="4"/>
+<circle cx="75" cy="85" r="6" fill="#176b91"/>
+<circle cx="165" cy="85" r="6" fill="#176b91"/>
+<line x1="75" y1="85" x2="145" y2="48" stroke="#c45b35" stroke-width="5"/>
+<text x="95" y="120" text-anchor="middle" font-size="13" fill="#526477">Open path</text>
+</g>
+</svg>
+</div>
+</section>
+
+<section class="card">
+<h2>9. Circuit Diagrams and Symbols</h2>
+<p>A representation of an electrical circuit using symbols is called a <strong>circuit diagram</strong>. Symbols make circuits easier to draw and understand.</p>
+<table>
+<tr><th>Electrical Component</th><th>Symbol (simplified)</th></tr>
+<tr><td>Electric cell</td><td><strong>— | | —</strong> (one long and one short line)</td></tr>
+<tr><td>Battery</td><td><strong>— | | | | —</strong> (more than one cell symbol)</td></tr>
+<tr><td>Electric lamp</td><td><strong>— (×) —</strong></td></tr>
+<tr><td>LED</td><td><strong>Diode symbol with two outward arrows</strong></td></tr>
+<tr><td>Switch ON</td><td><strong>— o—o —</strong></td></tr>
+<tr><td>Switch OFF</td><td><strong>— o/  o —</strong></td></tr>
+<tr><td>Wire</td><td><strong>——————</strong></td></tr>
+</table>
+<div class="note">
+<strong>Remember:</strong> In the symbol for an electric cell, the long line represents the positive terminal and the short line represents the negative terminal. The arrows in an LED symbol indicate that it emits light.
+</div>
+<h3>Simple Circuit Diagram</h3>
+<div class="diagram">
+<svg viewBox="0 0 520 210" role="img" aria-label="Circuit diagram with a cell, switch and lamp">
+<path d="M90 45 H230 M290 45 H430 V165 H90 V45" stroke="#176b91" stroke-width="3" fill="none"/>
+<circle cx="260" cy="45" r="29" fill="white" stroke="#176b91" stroke-width="3"/>
+<path d="M242 27 L278 63 M278 27 L242 63" stroke="#176b91" stroke-width="3"/>
+<line x1="180" y1="165" x2="180" y2="130" stroke="#176b91" stroke-width="3"/>
+<line x1="195" y1="155" x2="195" y2="140" stroke="#176b91" stroke-width="3"/>
+<path d="M195 147 H285" stroke="#176b91" stroke-width="3"/>
+<circle cx="330" cy="165" r="4" fill="#176b91"/>
+<circle cx="375" cy="165" r="4" fill="#176b91"/>
+<path d="M330 165 L370 140" stroke="#176b91" stroke-width="3"/>
+<text x="260" y="94" text-anchor="middle" font-size="14" fill="#145b8b">Lamp</text>
+<text x="190" y="190" text-anchor="middle" font-size="14" fill="#145b8b">Cell</text>
+<text x="350" y="190" text-anchor="middle" font-size="14" fill="#145b8b">Switch OFF</text>
+</svg>
+<p class="small">Simplified circuit representation showing a cell, lamp and switch.</p>
+</div>
+</section>
+
+<section class="card">
+<h2>10. Electrical Conductors and Insulators</h2>
+<p>Materials differ in their ability to allow electric current to pass through them.</p>
+<div class="grid">
+<div class="topic">
+<h3>Conductors</h3>
+<p>Materials through which electric current can flow easily are called conductors of electricity.</p>
+<p><strong>Examples:</strong> Copper, silver, gold, aluminium and other metals.</p>
+</div>
+<div class="topic">
+<h3>Insulators</h3>
+<p>Materials through which electric current cannot pass easily are called insulators or poor conductors of electricity.</p>
+<p><strong>Examples:</strong> Plastic, rubber, glass, wood and ceramics.</p>
+</div>
+</div>
+<h3>Examples of Materials</h3>
+<table>
+<tr><th>Material</th><th>Nature</th></tr>
+<tr><td>Metal key</td><td>Conductor</td></tr>
+<tr><td>Aluminium foil</td><td>Conductor</td></tr>
+<tr><td>Copper wire</td><td>Conductor</td></tr>
+<tr><td>Plastic scale</td><td>Insulator</td></tr>
+<tr><td>Rubber eraser</td><td>Insulator</td></tr>
+<tr><td>Glass bangle</td><td>Insulator</td></tr>
+<tr><td>Wooden stick</td><td>Insulator</td></tr>
+<tr><td>Paper</td><td>Insulator</td></tr>
+<tr><td>Wax</td><td>Insulator</td></tr>
+</table>
+<div class="highlight">
+<strong>Why are electric wires covered with plastic or rubber?</strong>
+<p>Plastic and rubber are electrical insulators. They help protect people from electric shocks by preventing direct contact with the conducting metal wire.</p>
+</div>
+</section>
+
+<section class="card">
+<h2>11. Safety Precautions</h2>
+<ul>
+<li>Never touch switches or plugs with wet hands.</li>
+<li>Never use electrical devices in wet areas.</li>
+<li>Do not handle equipment with damaged insulation or broken plugs.</li>
+<li>Never touch exposed electrical wires.</li>
+<li>Never perform school experiments using mains electricity.</li>
+<li>Use only suitable cells or batteries for classroom circuit activities, under teacher supervision.</li>
+</ul>
+<div class="warning">
+<strong>Important:</strong> The human body is a conductor of electricity. Electric current passing through the body may cause severe injury or even death.
+</div>
+</section>
+
+<section class="card">
+<h2>12. DC and AC Electricity</h2>
+<table>
+<tr><th>Direct Current (DC)</th><th>Alternating Current (AC)</th></tr>
+<tr><td>Electricity from cells and batteries is usually DC.</td><td>Electricity supplied from power plants to wall sockets is AC.</td></tr>
+<tr><td>Commonly powers small portable devices.</td><td>Used to run household appliances and larger devices.</td></tr>
+</table>
+</section>
+
+<section class="card">
+<h2>13. Concept Map – Electricity</h2>
+<div class="flow">
+<div class="flowbox">ELECTRICITY</div>
+<div class="arrow">↓</div>
+<div class="grid" style="width:100%">
+<div class="topic"><strong>Sources</strong><br>Electric cells and batteries</div>
+<div class="topic"><strong>Components</strong><br>Lamp, LED, wires and switch</div>
+<div class="topic"><strong>Circuits</strong><br>Open and closed circuits</div>
+<div class="topic"><strong>Materials</strong><br>Conductors and insulators</div>
+</div>
+<div class="arrow">↓</div>
+<div class="flowbox">Circuit diagrams and safe use of electricity</div>
+</div>
+</section>
+
+<section class="card">
+<h2>14. Quick Revision</h2>
+<ul>
+<li>An electric cell is a portable source of electrical energy.</li>
+<li>An electric cell has positive and negative terminals.</li>
+<li>A combination of two or more cells is called a battery.</li>
+<li>The thin wire inside an incandescent lamp is called a filament.</li>
+<li>An LED stands for Light Emitting Diode.</li>
+<li>The longer wire of an LED is positive and the shorter wire is negative.</li>
+<li>An electrical circuit is a complete path for electric current.</li>
+<li>A closed circuit allows current to flow; an open circuit does not.</li>
+<li>A switch completes or breaks a circuit.</li>
+<li>A circuit diagram represents a circuit using symbols.</li>
+<li>Conductors allow electric current to flow easily.</li>
+<li>Insulators do not allow electric current to pass through easily.</li>
+<li>Plastic and rubber are used to cover electric wires for safety.</li>
+<li>Battery electricity is usually DC, while mains supply is AC.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>15. NCERT Exercise – Questions and Answers</h2>
+
+<div class="answer">
+<strong>Q1. Choose the incorrect statement.</strong>
+<p><strong>Answer: (i)</strong> A switch is the source of electric current in a circuit.</p>
+<p>A switch does not produce electric current. It only completes or breaks the circuit.</p>
+</div>
+
+<div class="answer">
+<strong>Q2. Observe Fig. 3.16. With which material connected between ends A and B will the lamp not glow?</strong>
+<p><strong>Answer:</strong> The lamp will not glow if an electrical insulator, such as rubber, plastic, glass or dry wood, is connected between A and B.</p>
+<p>These materials do not allow electric current to pass through easily.</p>
+</div>
+
+<div class="answer">
+<strong>Q3. In Fig. 3.17, if the filament of one of the lamps is broken, will the other glow? Justify your answer.</strong>
+<p><strong>Answer:</strong> No, the other lamp will not glow.</p>
+<p>Both lamps are connected in the same series path. If one filament breaks, the circuit becomes open and current cannot flow through either lamp.</p>
+</div>
+
+<div class="answer">
+<strong>Q4. A student forgot to remove the insulating covering from the connecting wires while making a circuit. If the lamp and the cell are working properly, will the lamp glow?</strong>
+<p><strong>Answer:</strong> No, the lamp will not glow if the insulating covering prevents the metal ends of the wires from making electrical contact.</p>
+<p>The circuit will remain incomplete, so current cannot flow through it.</p>
+</div>
+
+<div class="answer">
+<strong>Q5. Draw a circuit diagram for a simple torch using symbols for electric components.</strong>
+<p><strong>Answer:</strong> A simple torch circuit contains a cell or battery, a lamp and a switch connected in one complete path. The switch controls whether the circuit is open or closed.</p>
+<div class="diagram">
+<svg viewBox="0 0 480 180" role="img" aria-label="Simple torch circuit diagram">
+<path d="M65 40 H205 M265 40 H410 V135 H65 V40" fill="none" stroke="#176b91" stroke-width="3"/>
+<circle cx="235" cy="40" r="27" fill="white" stroke="#176b91" stroke-width="3"/>
+<path d="M218 23 L252 57 M252 23 L218 57" stroke="#176b91" stroke-width="3"/>
+<line x1="135" y1="135" x2="135" y2="105" stroke="#176b91" stroke-width="3"/>
+<line x1="150" y1="126" x2="150" y2="114" stroke="#176b91" stroke-width="3"/>
+<path d="M150 120 H270" stroke="#176b91" stroke-width="3"/>
+<circle cx="300" cy="135" r="4" fill="#176b91"/>
+<circle cx="345" cy="135" r="4" fill="#176b91"/>
+<path d="M300 135 L340 112" stroke="#176b91" stroke-width="3"/>
+<text x="235" y="82" text-anchor="middle" font-size="13" fill="#145b8b">Lamp</text>
+<text x="140" y="158" text-anchor="middle" font-size="13" fill="#145b8b">Cell</text>
+<text x="325" y="158" text-anchor="middle" font-size="13" fill="#145b8b">Switch</text>
+</svg>
+</div>
+</div>
+
+<div class="answer">
+<strong>Q6. In Fig. 3.18, answer the following questions about switches S1 and S2.</strong>
+<ol>
+<li>If S2 is ON and S1 is OFF, which lamp(s) will glow?</li>
+<li>If S2 is OFF and S1 is ON, which lamp(s) will glow?</li>
+<li>If S1 and S2 are both ON, which lamp(s) will glow?</li>
+<li>If both S1 and S2 are OFF, which lamp(s) will glow?</li>
+</ol>
+<p><strong>Answer:</strong></p>
+<ol>
+<li>Neither lamp will glow.</li>
+<li>Neither lamp will glow.</li>
+<li>Both L1 and L2 will glow.</li>
+<li>Neither lamp will glow.</li>
+</ol>
+<p>Both switches are in the same circuit path. The circuit is complete only when both switches are ON.</p>
+</div>
+
+<div class="answer">
+<strong>Q7. Vidyut has made the circuit shown in Fig. 3.19. Even after closing the circuit, the lamp does not glow. What can be the possible reasons? How will you find out why the lamp did not glow?</strong>
+<p><strong>Answer:</strong> Possible reasons include:</p>
+<ul>
+<li>The electric cell may be exhausted.</li>
+<li>The lamp may be fused or damaged.</li>
+<li>Connections may be loose.</li>
+<li>The connecting wire may be broken.</li>
+<li>The insulating covering may not have been removed from the wire ends.</li>
+<li>The switch may not be making proper contact.</li>
+<li>The circuit may not be connected correctly.</li>
+</ul>
+<p><strong>How to check:</strong> Check the connections one by one. Use a known working cell and lamp to test the circuit components separately. Make sure all connections are secure and the switch is properly closed. These checks should be done using low-voltage cells under teacher supervision.</p>
+</div>
+
+<div class="answer">
+<strong>Q8. In Fig. 3.20, in which case(s) will the lamp/LED not glow when the switch is closed?</strong>
+<p><strong>Answer:</strong> An incandescent lamp glows irrespective of which terminal of the cell is connected to either terminal of the lamp, provided the circuit is complete. An LED glows only when connected with the correct polarity.</p>
+<p>Therefore, compare the battery polarity with the LED's positive and negative terminals in diagrams (c) and (d). The LED will not glow in the arrangement where its positive terminal is connected to the negative terminal of the battery.</p>
+</div>
+
+<div class="answer">
+<strong>Q9. Suppose the '+' and '−' symbols cannot be read on a battery. Suggest a method to identify the two terminals of this battery.</strong>
+<p><strong>Answer:</strong> Use an LED whose positive and negative terminals are known.</p>
+<ul>
+<li>Connect the LED to the two terminals of the battery using suitable wires.</li>
+<li>If the LED glows, the battery terminal connected to the longer wire of the LED is positive.</li>
+<li>The other battery terminal is negative.</li>
+<li>If the LED does not glow, interchange the connections and check again.</li>
+</ul>
+</div>
+
+<div class="answer">
+<strong>Q10. You are given six cells marked A, B, C, D, E and F. Some are working and some are not. Design an activity to identify which cells are working.</strong>
+<p><strong>(i) Materials required:</strong> A small torch lamp or suitable LED, connecting wires and a suitable holder.</p>
+<p><strong>(ii) Procedure:</strong></p>
+<ol>
+<li>Make a simple circuit using a lamp, connecting wires and one cell.</li>
+<li>Test cell A and observe whether the lamp glows.</li>
+<li>Repeat the same test separately with cells B, C, D, E and F.</li>
+<li>Keep the connections correct and secure during each test.</li>
+</ol>
+<p><strong>(iii) Observation:</strong> Cells that make the lamp glow are working. Cells that do not make the lamp glow may be exhausted or faulty. Confirm by checking the lamp and connections with a known working cell.</p>
+</div>
+
+<div class="answer">
+<strong>Q11. Using an LED that requires two cells in series to glow, Tanya made the circuit shown in Fig. 3.21. Will the lamp glow? If not, draw the wires for correct connections.</strong>
+<p><strong>Answer:</strong> No, the LED will not glow if the two cells are connected incorrectly as shown.</p>
+<p>For correct connections:</p>
+<ul>
+<li>Connect the positive terminal of one cell to the negative terminal of the other cell.</li>
+<li>Connect the free positive terminal of the battery to the longer wire (positive terminal) of the LED.</li>
+<li>Connect the free negative terminal of the battery to the shorter wire (negative terminal) of the LED.</li>
+</ul>
+</div>
+
+</section>
+
+<section class="card">
+<h2>16. Additional Important Questions</h2>
+
+<div class="answer">
+<strong>1. What is an electric cell?</strong>
+<p>An electric cell is a portable source of electrical energy.</p>
+</div>
+
+<div class="answer">
+<strong>2. What is a battery?</strong>
+<p>A combination of two or more electric cells is called a battery.</p>
+</div>
+
+<div class="answer">
+<strong>3. What is a filament?</strong>
+<p>The thin wire inside an incandescent lamp that becomes hot and glows is called the filament.</p>
+</div>
+
+<div class="answer">
+<strong>4. What is an LED?</strong>
+<p>LED stands for Light Emitting Diode. It is a lamp that emits light when current passes through it in the correct direction.</p>
+</div>
+
+<div class="answer">
+<strong>5. What is an electrical circuit?</strong>
+<p>An electrical circuit is a complete path through which electric current can flow.</p>
+</div>
+
+<div class="answer">
+<strong>6. What is a closed circuit?</strong>
+<p>A circuit that provides a complete path for electric current is called a closed circuit.</p>
+</div>
+
+<div class="answer">
+<strong>7. What is an open circuit?</strong>
+<p>A circuit with a break or gap in its path is called an open circuit.</p>
+</div>
+
+<div class="answer">
+<strong>8. What is the function of a switch?</strong>
+<p>A switch completes or breaks an electrical circuit.</p>
+</div>
+
+<div class="answer">
+<strong>9. What are conductors?</strong>
+<p>Materials through which electric current can flow easily are called conductors.</p>
+</div>
+
+<div class="answer">
+<strong>10. What are insulators?</strong>
+<p>Materials through which electric current cannot pass easily are called insulators.</p>
+</div>
+
+<div class="answer">
+<strong>11. Why is copper used for making electric wires?</strong>
+<p>Copper is a good conductor of electricity. It is comparatively less costly and abundantly available than some other excellent conductors.</p>
+</div>
+
+<div class="answer">
+<strong>12. Why are wires covered with rubber or plastic?</strong>
+<p>Rubber and plastic are electrical insulators. They help protect people from electric shocks.</p>
+</div>
+
+</section>
+
+<section class="card">
+<h2>17. Online MCQ Practice Quiz</h2>
+<p>Choose the correct option for each question and click Submit to check your score.</p>
+
+<form id="quiz">
+
+<div class="quiz-q">
+<strong>1. An electric cell is a source of:</strong>
+<label><input type="radio" name="q1" value="a"> Sound energy</label>
+<label><input type="radio" name="q1" value="b"> Electrical energy</label>
+<label><input type="radio" name="q1" value="c"> Wind energy</label>
+<label><input type="radio" name="q1" value="d"> Solar energy</label>
+</div>
+
+<div class="quiz-q">
+<strong>2. The positive terminal of a common electric cell is:</strong>
+<label><input type="radio" name="q2" value="a"> Flat metal disc</label>
+<label><input type="radio" name="q2" value="b"> Plastic covering</label>
+<label><input type="radio" name="q2" value="c"> Protruding metal cap</label>
+<label><input type="radio" name="q2" value="d"> Spring</label>
+</div>
+
+<div class="quiz-q">
+<strong>3. A combination of two or more electric cells is called:</strong>
+<label><input type="radio" name="q3" value="a"> Switch</label>
+<label><input type="radio" name="q3" value="b"> Battery</label>
+<label><input type="radio" name="q3" value="c"> Filament</label>
+<label><input type="radio" name="q3" value="d"> Insulator</label>
+</div>
+
+<div class="quiz-q">
+<strong>4. The thin wire inside an incandescent lamp is called:</strong>
+<label><input type="radio" name="q4" value="a"> Terminal</label>
+<label><input type="radio" name="q4" value="b"> Filament</label>
+<label><input type="radio" name="q4" value="c"> Switch</label>
+<label><input type="radio" name="q4" value="d"> Insulator</label>
+</div>
+
+<div class="quiz-q">
+<strong>5. LED stands for:</strong>
+<label><input type="radio" name="q5" value="a"> Light Energy Device</label>
+<label><input type="radio" name="q5" value="b"> Light Emitting Diode</label>
+<label><input type="radio" name="q5" value="c"> Low Energy Display</label>
+<label><input type="radio" name="q5" value="d"> Light Electric Disc</label>
+</div>
+
+<div class="quiz-q">
+<strong>6. The longer wire of an LED is its:</strong>
+<label><input type="radio" name="q6" value="a"> Negative terminal</label>
+<label><input type="radio" name="q6" value="b"> Positive terminal</label>
+<label><input type="radio" name="q6" value="c"> Glass terminal</label>
+<label><input type="radio" name="q6" value="d"> Filament</label>
+</div>
+
+<div class="quiz-q">
+<strong>7. An LED allows current to pass through it:</strong>
+<label><input type="radio" name="q7" value="a"> In both directions</label>
+<label><input type="radio" name="q7" value="b"> In one direction only</label>
+<label><input type="radio" name="q7" value="c"> In no direction</label>
+<label><input type="radio" name="q7" value="d"> Only when switched off</label>
+</div>
+
+<div class="quiz-q">
+<strong>8. A complete path for electric current is called:</strong>
+<label><input type="radio" name="q8" value="a"> Open circuit</label>
+<label><input type="radio" name="q8" value="b"> Electrical circuit</label>
+<label><input type="radio" name="q8" value="c"> Insulator</label>
+<label><input type="radio" name="q8" value="d"> Filament</label>
+</div>
+
+<div class="quiz-q">
+<strong>9. A switch in the OFF position makes the circuit:</strong>
+<label><input type="radio" name="q9" value="a"> Closed</label>
+<label><input type="radio" name="q9" value="b"> Open</label>
+<label><input type="radio" name="q9" value="c"> Brighter</label>
+<label><input type="radio" name="q9" value="d"> Hotter</label>
+</div>
+
+<div class="quiz-q">
+<strong>10. Which of the following is a good conductor?</strong>
+<label><input type="radio" name="q10" value="a"> Rubber</label>
+<label><input type="radio" name="q10" value="b"> Plastic</label>
+<label><input type="radio" name="q10" value="c"> Copper</label>
+<label><input type="radio" name="q10" value="d"> Glass</label>
+</div>
+
+<div class="quiz-q">
+<strong>11. Which of the following is an electrical insulator?</strong>
+<label><input type="radio" name="q11" value="a"> Aluminium</label>
+<label><input type="radio" name="q11" value="b"> Copper</label>
+<label><input type="radio" name="q11" value="c"> Silver</label>
+<label><input type="radio" name="q11" value="d"> Rubber</label>
+</div>
+
+<div class="quiz-q">
+<strong>12. Electric wires are covered with plastic because plastic is:</strong>
+<label><input type="radio" name="q12" value="a"> A conductor</label>
+<label><input type="radio" name="q12" value="b"> An insulator</label>
+<label><input type="radio" name="q12" value="c"> A battery</label>
+<label><input type="radio" name="q12" value="d"> A filament</label>
+</div>
+
+<div class="quiz-q">
+<strong>13. Electricity from cells and batteries is usually:</strong>
+<label><input type="radio" name="q13" value="a"> AC</label>
+<label><input type="radio" name="q13" value="b"> DC</label>
+<label><input type="radio" name="q13" value="c"> Sound</label>
+<label><input type="radio" name="q13" value="d"> Heat</label>
+</div>
+
+<div class="quiz-q">
+<strong>14. The direction of electric current is taken from:</strong>
+<label><input type="radio" name="q14" value="a"> Negative to positive terminal</label>
+<label><input type="radio" name="q14" value="b"> Positive to negative terminal</label>
+<label><input type="radio" name="q14" value="c"> Switch to lamp only</label>
+<label><input type="radio" name="q14" value="d"> Lamp to cell only</label>
+</div>
+
+<div class="quiz-q">
+<strong>15. Which device completes or breaks a circuit?</strong>
+<label><input type="radio" name="q15" value="a"> Cell</label>
+<label><input type="radio" name="q15" value="b"> Filament</label>
+<label><input type="radio" name="q15" value="c"> Switch</label>
+<label><input type="radio" name="q15" value="d"> Insulator</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Submit Answers</button>
+<button type="reset" onclick="document.getElementById('quizResult').innerHTML=''">Reset Quiz</button>
+</form>
+
+<div id="quizResult"></div>
+</section>
+
+<section class="card">
+<h2>18. Explore and Think</h2>
+<ul>
+<li>Why does a torch lamp glow only in one position of its switch?</li>
+<li>Why does an LED need to be connected with the correct polarity?</li>
+<li>Why are metals used for making connecting wires?</li>
+<li>Why should electrical appliances not be handled with wet hands?</li>
+<li>What changes would occur in daily life if electricity supply stopped for two days?</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<strong>Class 7 Science | Chapter 3</strong>
+<p>Electricity: Circuits and their Components</p>
+<p class="small" style="color:#e2f5ff">Observe • Connect • Understand • Explore Safely</p>
+</footer>
+
+<script>
+function checkQuiz(){
+const answers={
+q1:"b",q2:"c",q3:"b",q4:"b",q5:"b",
+q6:"b",q7:"b",q8:"b",q9:"b",q10:"c",
+q11:"d",q12:"b",q13:"b",q14:"b",q15:"c"
+};
+let score=0;
+let attempted=0;
+for(let q in answers){
+let selected=document.querySelector('input[name="'+q+'"]:checked');
+if(selected){
+attempted++;
+if(selected.value===answers[q])score++;
+}
+}
+let result=document.getElementById("quizResult");
+result.innerHTML="Your Score: "+score+" / 15<br>Attempted: "+attempted+" / 15";
+if(attempted<15){
+result.innerHTML+="<br>Please attempt all questions for a complete score.";
+}
+}
+</script>
+
+</body>
+</html>
