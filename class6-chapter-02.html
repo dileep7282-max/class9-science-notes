@@ -644,7 +644,33 @@ footer{text-align:center;padding:25px;color:var(--muted)}
  Science Learning Portal
 </footer>
 
-<section class="visual-learning" aria-label="Visual learning diagram"><span class="visual-tag">Visual Learning</span><h2>📘 Diversity of living things</h2><p class="visual-sub">चित्र / अवधारणा मानचित्र</p><div class="visual-flow" role="img" aria-label="Plants → Animals → Microorganisms → Habitats → Biodiversity"><div class="visual-node">Plants</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Animals</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Microorganisms</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Habitats</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Biodiversity</div></div><p class="visual-note"><strong>मुख्य बात:</strong> Organisms vary in structure, food habits and habitats.</p></section>
+
+<section class="real-science-diagram" aria-label="Diversity of living organisms">
+  <style>
+    .real-science-diagram{margin:26px 0;padding:16px;border:1px solid #cbdfea;border-radius:16px;background:#fff;box-shadow:0 5px 18px rgba(20,60,90,.07)}
+    .real-science-diagram h2{margin:0 0 12px;color:#173f5f;font-size:1.25rem}
+    .real-science-diagram svg{display:block;width:100%;height:auto;max-width:900px;margin:auto}
+    @media print{.real-science-diagram{break-inside:avoid;box-shadow:none}}
+  </style>
+  <h2>चित्र: Diversity of living organisms</h2>
+  <svg viewBox="0 0 760 340" role="img" aria-label="Diversity of living organisms" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#256b8b"/></marker>
+      <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bdc82"/><stop offset="1" stop-color="#27834b"/></linearGradient>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a8e2f2"/><stop offset="1" stop-color="#398dbb"/></linearGradient>
+    </defs>
+    <rect x="2" y="2" width="756" height="336" rx="18" fill="#f7fbff" stroke="#c7dce9" stroke-width="2"/>
+    <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#173f5f">Diversity of living organisms</text>
+    
+      <rect x="300" y="65" width="160" height="55" rx="12" fill="#dcecf5" stroke="#5f8ba5" stroke-width="3"/><text x="380" y="100" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Living things</text>
+      <path d="M380 120 V155 M200 155 H560 M200 155 V185 M560 155 V185" stroke="#5f8ba5" stroke-width="3" fill="none"/>
+      <rect x="115" y="185" width="170" height="70" rx="12" fill="#dff0dc" stroke="#6b9a66" stroke-width="3"/><text x="200" y="225" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Plants</text>
+      <rect x="475" y="185" width="170" height="70" rx="12" fill="#f5e7d2" stroke="#b38b58" stroke-width="3"/><text x="560" y="225" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Animals</text>
+      <text x="380" y="305" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Groups based on shared characteristics</text>
+      
+    </svg>
+</section>
+
 </main>
 
 <script>

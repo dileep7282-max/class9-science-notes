@@ -679,7 +679,33 @@ onclick="document.getElementById('quizResult').textContent=''">Try Again</button
 </ul>
 </section>
 
-<section class="visual-learning" aria-label="Visual learning diagram"><span class="visual-tag">Visual Learning</span><h2>📘 Nature&#x27;s interconnected resources</h2><p class="visual-sub">चित्र / अवधारणा मानचित्र</p><div class="visual-flow" role="img" aria-label="Sunlight → Air &amp; water → Plants → Animals → Decomposers"><div class="visual-node">Sunlight</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Air &amp; water</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Plants</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Animals</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Decomposers</div></div><p class="visual-note"><strong>मुख्य बात:</strong> Natural resources and organisms are interconnected.</p></section>
+
+<section class="real-science-diagram" aria-label="Food chain in an ecosystem">
+  <style>
+    .real-science-diagram{margin:26px 0;padding:16px;border:1px solid #cbdfea;border-radius:16px;background:#fff;box-shadow:0 5px 18px rgba(20,60,90,.07)}
+    .real-science-diagram h2{margin:0 0 12px;color:#173f5f;font-size:1.25rem}
+    .real-science-diagram svg{display:block;width:100%;height:auto;max-width:900px;margin:auto}
+    @media print{.real-science-diagram{break-inside:avoid;box-shadow:none}}
+  </style>
+  <h2>चित्र: Food chain in an ecosystem</h2>
+  <svg viewBox="0 0 760 340" role="img" aria-label="Food chain in an ecosystem" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#256b8b"/></marker>
+      <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bdc82"/><stop offset="1" stop-color="#27834b"/></linearGradient>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a8e2f2"/><stop offset="1" stop-color="#398dbb"/></linearGradient>
+    </defs>
+    <rect x="2" y="2" width="756" height="336" rx="18" fill="#f7fbff" stroke="#c7dce9" stroke-width="2"/>
+    <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#173f5f">Food chain in an ecosystem</text>
+    
+      <circle cx="120" cy="180" r="35" fill="#ffc94a"/><text x="120" y="245" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Sun</text>
+      <path d="M245 245 V150 M245 190 Q205 150 180 175 Q205 210 245 200 M245 180 Q280 130 310 155 Q285 195 245 190" stroke="#2e8548" stroke-width="8" fill="#8dcf7c"/><text x="245" y="285" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Plant</text>
+      <path d="M390 180 Q420 130 465 165 L480 210 L410 210Z" fill="#88a8c4" stroke="#45677e" stroke-width="3"/><text x="435" y="245" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Herbivore</text>
+      <path d="M555 180 L590 145 L650 160 L665 205 L590 220Z" fill="#c18b67" stroke="#855c42" stroke-width="3"/><text x="615" y="245" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Carnivore</text>
+      <path d="M165 180 H195 M290 180 H385 M485 180 H550" stroke="#256b8b" stroke-width="3" marker-end="url(#arr)"/>
+      
+    </svg>
+</section>
+
 </main>
 
 <footer>

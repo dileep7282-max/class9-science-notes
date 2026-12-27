@@ -541,15 +541,34 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:13px}
 </section>
 
 
-<section class="visual-learning" aria-label="Visual learning diagram">
-  <span class="visual-tag">Visual Learning</span>
-  <h2>📘 Characteristics of living creatures</h2>
-  <p class="visual-sub">चित्र / अवधारणा मानचित्र</p>
-  <div class="visual-flow" role="img" aria-label="Need food and water → Respire → Grow and develop → Respond to surroundings → Reproduce">
-    <div class="visual-node">Need food and water</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Respire</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Grow and develop</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Respond to surroundings</div><div class="visual-arrow" aria-hidden="true">→</div><div class="visual-node">Reproduce</div>
-  </div>
-  <p class="visual-note"><strong>मुख्य बात:</strong> Living organisms show life processes such as nutrition, respiration, growth, response and reproduction.</p>
+
+<section class="real-science-diagram" aria-label="Parts of a flowering plant">
+  <style>
+    .real-science-diagram{margin:26px 0;padding:16px;border:1px solid #cbdfea;border-radius:16px;background:#fff;box-shadow:0 5px 18px rgba(20,60,90,.07)}
+    .real-science-diagram h2{margin:0 0 12px;color:#173f5f;font-size:1.25rem}
+    .real-science-diagram svg{display:block;width:100%;height:auto;max-width:900px;margin:auto}
+    @media print{.real-science-diagram{break-inside:avoid;box-shadow:none}}
+  </style>
+  <h2>चित्र: Parts of a flowering plant</h2>
+  <svg viewBox="0 0 760 340" role="img" aria-label="Parts of a flowering plant" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#256b8b"/></marker>
+      <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bdc82"/><stop offset="1" stop-color="#27834b"/></linearGradient>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a8e2f2"/><stop offset="1" stop-color="#398dbb"/></linearGradient>
+    </defs>
+    <rect x="2" y="2" width="756" height="336" rx="18" fill="#f7fbff" stroke="#c7dce9" stroke-width="2"/>
+    <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#173f5f">Parts of a flowering plant</text>
+    
+      <path d="M380 260 Q378 180 380 90" stroke="#267b43" stroke-width="10" fill="none"/>
+      <path d="M378 155 Q300 100 250 135 Q275 195 378 174" fill="url(#leaf)" stroke="#267b43" stroke-width="3"/>
+      <path d="M382 135 Q450 70 515 105 Q495 165 382 155" fill="url(#leaf)" stroke="#267b43" stroke-width="3"/>
+      <path d="M380 90 Q340 45 310 75 Q335 115 380 105 Q425 115 450 75 Q420 45 380 90" fill="#f4a9c6" stroke="#a94d79" stroke-width="3"/>
+      <path d="M380 260 Q350 280 335 315 M380 260 Q405 285 420 315 M380 260 Q370 290 370 320" stroke="#b47b45" stroke-width="6" fill="none"/>
+      <text x="380" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Flower</text><text x="225" y="128" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Leaf</text><text x="545" y="110" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Leaf</text><text x="430" y="205" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Stem</text><text x="485" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="#23445a">Roots</text>
+      <path d="M420 198 L395 170 M500 290 L410 285" stroke="#67899b" stroke-width="2"/>
+    </svg>
 </section>
+
 
 </main>
 
